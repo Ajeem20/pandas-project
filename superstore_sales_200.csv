@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Customer_Name,City,Category,Product,Quantity,Unit_Price_INR,Total_Sales_INR,Payment_Mode
+ORD0001,2026-02-01,Dhruv Patel,Mumbai,Electronics,Wireless Mouse,3,599,1797,Card
+ORD0002,2026-01-05,Diya Singh,Bengaluru,Electronics,Headphones,4,2999,11996,UPI
+ORD0003,2026-03-25,Samar Shah,Bengaluru,Electronics,Tablet,2,15999,31998,UPI
+ORD0004,2026-03-31,Aarohi Nair,Pune,Home & Kitchen,Mixer Grinder,2,2499,4998,UPI
+ORD0005,2026-02-18,Reyansh Das,Hyderabad,Home & Kitchen,Water Bottle,1,299,299,Card
+ORD0006,2026-01-16,Ayaan Singh,Lucknow,Electronics,External SSD,5,4999,24995,UPI
+ORD0007,2026-01-09,Kabir Joshi,Pune,Home & Kitchen,Storage Box,2,399,798,Net Banking
+ORD0008,2026-02-05,Ira Das,Jaipur,Fashion,Jeans,4,1299,5196,UPI
+ORD0009,2026-03-19,Arjun Reddy,Bengaluru,Fashion,Formal Shirt,1,899,899,UPI
+ORD0010,2026-01-29,Yash Verma,Bengaluru,Books,Statistics Made Easy,5,550,2750,Cash
+ORD0011,2026-01-09,Pari Bose,Hyderabad,Home & Kitchen,Coffee Maker,3,2999,8997,UPI
+ORD0012,2026-01-19,Atharv Patel,Bengaluru,Books,Learning Pandas,4,649,2596,Card
+ORD0013,2026-03-16,Zoya Das,Bengaluru,Home & Kitchen,Storage Box,4,399,1596,Net Banking
+ORD0014,2026-01-12,Anaya Gupta,Jaipur,Fashion,Casual Shoes,4,1799,7196,Card
+ORD0015,2026-02-19,Ayaan Sethi,Kolkata,Books,Power BI Introduction,1,699,699,Card
+ORD0016,2026-02-04,Tara Gupta,Pune,Electronics,Bluetooth Speaker,5,1799,8995,UPI
+ORD0017,2026-03-06,Aadhya Roy,Mumbai,Books,Python Basics,3,450,1350,Cash
+ORD0018,2026-01-26,Myra Das,Jaipur,Home & Kitchen,Wall Clock,5,699,3495,Card
+ORD0019,2026-03-04,Diya Gupta,Hyderabad,Electronics,Headphones,3,2999,8997,Cash
+ORD0020,2026-01-31,Kian Singh,Mumbai,Home & Kitchen,Non-stick Pan,1,999,999,Card
+ORD0021,2026-01-17,Manav Reddy,Jaipur,Electronics,Tablet,2,15999,31998,UPI
+ORD0022,2026-03-30,Krish Kapoor,Chennai,Books,Introduction to SQL,5,499,2495,Net Banking
+ORD0023,2026-02-27,Saanvi Joshi,Bengaluru,Home & Kitchen,Air Fryer,5,4299,21495,UPI
+ORD0024,2026-01-30,Anvi Joshi,Delhi,Electronics,Headphones,5,2999,14995,UPI
+ORD0025,2026-01-05,Tara Singh,Lucknow,Electronics,Keyboard,1,1499,1499,UPI
+ORD0026,2026-01-17,Kian Bose,Kolkata,Books,Introduction to SQL,5,499,2495,UPI
+ORD0027,2026-01-13,Reyansh Shah,Hyderabad,Books,Learning Pandas,2,649,1298,UPI
+ORD0028,2026-01-08,Zoya Nair,Mumbai,Books,Python Basics,1,450,450,UPI
+ORD0029,2026-01-18,Aarohi Mehta,Pune,Fashion,Casual Shoes,4,1799,7196,Card
+ORD0030,2026-01-13,Anaya Reddy,Delhi,Electronics,External SSD,5,4999,24995,Net Banking
+ORD0031,2026-03-04,Manav Kumar,Chennai,Fashion,Sneakers,4,2199,8796,Net Banking
+ORD0032,2026-02-19,Atharv Jain,Pune,Fashion,Handbag,1,1499,1499,UPI
+ORD0033,2026-02-07,Pari Verma,Ahmedabad,Books,Excel for Beginners,2,399,798,Card
+ORD0034,2026-01-07,Anvi Khan,Lucknow,Electronics,Webcam,1,2299,2299,Net Banking
+ORD0035,2026-01-11,Aadhya Singh,Ahmedabad,Fashion,Cotton T-Shirt,5,499,2495,UPI
+ORD0036,2026-03-14,Sara Bose,Ahmedabad,Fashion,Handbag,1,1499,1499,UPI
+ORD0037,2026-03-14,Aisha Nair,Pune,Electronics,Smart Watch,5,3499,17495,UPI
+ORD0038,2026-02-20,Advik Kapoor,Kolkata,Home & Kitchen,Non-stick Pan,3,999,2997,UPI
+ORD0039,2026-03-21,Kian Gupta,Mumbai,Electronics,Wireless Mouse,4,599,2396,Card
+ORD0040,2026-01-09,Sara Das,Pune,Home & Kitchen,Table Lamp,3,899,2697,UPI
+ORD0041,2026-01-02,Pihu Kapoor,Mumbai,Home & Kitchen,Storage Box,5,399,1995,Net Banking
+ORD0042,2026-01-14,Pihu Patel,Pune,Fashion,Formal Shirt,1,899,899,UPI
+ORD0043,2026-03-29,Atharv Roy,Kolkata,Fashion,Kurti,2,749,1498,UPI
+ORD0044,2026-02-05,Kabir Sharma,Hyderabad,Electronics,Bluetooth Speaker,4,1799,7196,Cash
+ORD0045,2026-03-12,Aarohi Reddy,Delhi,Home & Kitchen,Table Lamp,4,899,3596,UPI
+ORD0046,2026-02-17,Anvi Reddy,Jaipur,Fashion,Casual Shoes,1,1799,1799,UPI
+ORD0047,2026-01-06,Rohan Kumar,Bengaluru,Electronics,Power Bank,3,1199,3597,Card
+ORD0048,2026-03-21,Myra Joshi,Jaipur,Home & Kitchen,Wall Clock,4,699,2796,Net Banking
+ORD0049,2026-01-23,Tara Shah,Bengaluru,Fashion,Handbag,1,1499,1499,UPI
+ORD0050,2026-03-02,Dhruv Kumar,Kolkata,Electronics,Smart Watch,1,3499,3499,UPI
+ORD0051,2026-03-26,Krish Malhotra,Hyderabad,Fashion,Hoodie,1,1599,1599,UPI
+ORD0052,2026-03-24,Om Malhotra,Lucknow,Electronics,Power Bank,3,1199,3597,UPI
+ORD0053,2026-01-23,Anvi Rao,Delhi,Electronics,Bluetooth Speaker,3,1799,5397,UPI
+ORD0054,2026-02-25,Ritvik Roy,Mumbai,Books,Python Projects,3,699,2097,UPI
+ORD0055,2026-02-25,Aarav Roy,Lucknow,Fashion,Formal Shirt,1,899,899,Card
+ORD0056,2026-01-09,Tara Sethi,Hyderabad,Fashion,Kurti,4,749,2996,Card
+ORD0057,2026-02-09,Neil Nair,Chennai,Electronics,Power Bank,5,1199,5995,Card
+ORD0058,2026-03-27,Ayaan Mehta,Ahmedabad,Fashion,Hoodie,4,1599,6396,Card
+ORD0059,2026-02-08,Rudra Kumar,Chennai,Books,Data Science Handbook,1,799,799,Cash
+ORD0060,2026-02-26,Pari Roy,Kolkata,Home & Kitchen,Air Fryer,4,4299,17196,Cash
+ORD0061,2026-03-07,Misha Nair,Mumbai,Fashion,Jeans,3,1299,3897,Cash
+ORD0062,2026-01-26,Myra Sharma,Delhi,Fashion,Formal Shirt,2,899,1798,UPI
+ORD0063,2026-02-28,Neil Bose,Bengaluru,Books,Power BI Introduction,1,699,699,Card
+ORD0064,2026-02-01,Myra Sharma,Mumbai,Books,Business Statistics,4,599,2396,Cash
+ORD0065,2026-03-01,Anaya Reddy,Bengaluru,Fashion,Sneakers,5,2199,10995,Net Banking
+ORD0066,2026-03-01,Aisha Reddy,Ahmedabad,Electronics,External SSD,2,4999,9998,UPI
+ORD0067,2026-02-24,Pihu Jain,Jaipur,Books,Power BI Introduction,5,699,3495,Card
+ORD0068,2026-02-01,Navya Roy,Kolkata,Books,Business Statistics,3,599,1797,Card
+ORD0069,2026-02-06,Sara Rao,Hyderabad,Home & Kitchen,Air Fryer,1,4299,4299,UPI
+ORD0070,2026-01-30,Ayaan Patel,Bengaluru,Electronics,USB-C Cable,2,349,698,UPI
+ORD0071,2026-03-01,Neil Verma,Bengaluru,Books,Python Projects,5,699,3495,Cash
+ORD0072,2026-03-15,Ayaan Khan,Delhi,Books,Power BI Introduction,1,699,699,Net Banking
+ORD0073,2026-03-10,Samar Sethi,Bengaluru,Home & Kitchen,Coffee Maker,4,2999,11996,Card
+ORD0074,2026-01-04,Ayaan Nair,Chennai,Home & Kitchen,Coffee Maker,4,2999,11996,Card
+ORD0075,2026-03-10,Diya Malhotra,Ahmedabad,Books,Excel for Beginners,5,399,1995,Card
+ORD0076,2026-01-18,Ira Mehta,Delhi,Electronics,Bluetooth Speaker,4,1799,7196,UPI
+ORD0077,2026-02-11,Tara Malhotra,Pune,Home & Kitchen,Non-stick Pan,4,999,3996,Cash
+ORD0078,2026-03-02,Diya Reddy,Delhi,Books,Statistics Made Easy,1,550,550,Net Banking
+ORD0079,2026-03-25,Kabir Sharma,Bengaluru,Home & Kitchen,Non-stick Pan,1,999,999,UPI
+ORD0080,2026-01-31,Advik Khan,Mumbai,Electronics,Headphones,2,2999,5998,Card
+ORD0081,2026-02-17,Arjun Sethi,Ahmedabad,Fashion,Denim Jacket,3,1999,5997,Net Banking
+ORD0082,2026-01-14,Anvi Sharma,Pune,Electronics,USB-C Cable,3,349,1047,Card
+ORD0083,2026-01-10,Anvi Joshi,Mumbai,Books,Learning Pandas,2,649,1298,Card
+ORD0084,2026-03-14,Kabir Das,Lucknow,Home & Kitchen,Storage Box,1,399,399,UPI
+ORD0085,2026-03-24,Tara Sharma,Chennai,Home & Kitchen,Water Bottle,5,299,1495,Cash
+ORD0086,2026-03-23,Ira Patel,Chennai,Electronics,Smart Watch,3,3499,10497,UPI
+ORD0087,2026-03-03,Ira Shah,Ahmedabad,Home & Kitchen,Storage Box,5,399,1995,UPI
+ORD0088,2026-02-27,Sara Jain,Ahmedabad,Fashion,Jeans,3,1299,3897,Card
+ORD0089,2026-03-05,Yash Mehta,Kolkata,Books,Python Projects,1,699,699,UPI
+ORD0090,2026-03-18,Navya Reddy,Delhi,Home & Kitchen,Electric Kettle,3,1199,3597,Card
+ORD0091,2026-02-22,Riya Reddy,Bengaluru,Fashion,Jeans,2,1299,2598,Card
+ORD0092,2026-01-12,Rudra Joshi,Chennai,Books,Business Statistics,1,599,599,Card
+ORD0093,2026-03-02,Pihu Roy,Hyderabad,Home & Kitchen,Storage Box,3,399,1197,UPI
+ORD0094,2026-02-04,Kiara Rao,Bengaluru,Home & Kitchen,Electric Kettle,4,1199,4796,UPI
+ORD0095,2026-03-10,Aadhya Kumar,Bengaluru,Fashion,Kurti,1,749,749,Card
+ORD0096,2026-03-18,Rudra Gupta,Bengaluru,Home & Kitchen,Storage Box,5,399,1995,UPI
+ORD0097,2026-01-02,Samar Patel,Pune,Home & Kitchen,Table Lamp,3,899,2697,UPI
+ORD0098,2026-03-31,Advik Khan,Mumbai,Electronics,Tablet,3,15999,47997,Cash
+ORD0099,2026-02-26,Tara Mehta,Delhi,Home & Kitchen,Air Fryer,4,4299,17196,UPI
+ORD0100,2026-02-21,Riya Singh,Ahmedabad,Books,Data Analytics,1,599,599,Card
+ORD0101,2026-03-14,Kiara Singh,Bengaluru,Electronics,USB-C Cable,2,349,698,UPI
+ORD0102,2026-03-21,Dhruv Roy,Chennai,Books,Power BI Introduction,5,699,3495,Card
+ORD0103,2026-02-24,Kiara Bose,Ahmedabad,Books,Statistics Made Easy,5,550,2750,UPI
+ORD0104,2026-02-03,Isha Mehta,Bengaluru,Electronics,Keyboard,2,1499,2998,UPI
+ORD0105,2026-02-22,Dev Sethi,Kolkata,Electronics,USB-C Cable,1,349,349,UPI
+ORD0106,2026-03-31,Ira Singh,Bengaluru,Fashion,Formal Shirt,3,899,2697,Net Banking
+ORD0107,2026-03-11,Dhruv Patel,Pune,Fashion,Handbag,1,1499,1499,Cash
+ORD0108,2026-02-09,Ritvik Bose,Pune,Electronics,Wireless Mouse,2,599,1198,UPI
+ORD0109,2026-02-04,Om Reddy,Kolkata,Books,Statistics Made Easy,4,550,2200,UPI
+ORD0110,2026-03-19,Atharv Sharma,Mumbai,Electronics,Smart Watch,3,3499,10497,UPI
+ORD0111,2026-01-06,Aadhya Khan,Lucknow,Electronics,Power Bank,5,1199,5995,Card
+ORD0112,2026-02-25,Riya Singh,Kolkata,Home & Kitchen,Table Lamp,5,899,4495,UPI
+ORD0113,2026-01-21,Tara Shah,Kolkata,Home & Kitchen,Electric Kettle,1,1199,1199,UPI
+ORD0114,2026-02-28,Isha Nair,Pune,Books,Data Science Handbook,1,799,799,UPI
+ORD0115,2026-03-26,Samar Jain,Chennai,Books,Data Science Handbook,1,799,799,UPI
+ORD0116,2026-03-22,Dev Verma,Bengaluru,Home & Kitchen,Storage Box,4,399,1596,UPI
+ORD0117,2026-03-31,Riya Gupta,Delhi,Fashion,Formal Shirt,4,899,3596,Net Banking
+ORD0118,2026-03-12,Aarav Reddy,Chennai,Fashion,Sneakers,3,2199,6597,UPI
+ORD0119,2026-03-24,Myra Khan,Pune,Electronics,External SSD,1,4999,4999,Card
+ORD0120,2026-03-02,Sara Jain,Lucknow,Home & Kitchen,Coffee Maker,4,2999,11996,UPI
+ORD0121,2026-01-18,Vivaan Rao,Chennai,Fashion,Winter Jacket,5,2499,12495,UPI
+ORD0122,2026-02-08,Anvi Bose,Kolkata,Home & Kitchen,Mixer Grinder,3,2499,7497,Cash
+ORD0123,2026-02-14,Tara Reddy,Lucknow,Books,Data Science Handbook,4,799,3196,UPI
+ORD0124,2026-03-15,Ayaan Joshi,Chennai,Home & Kitchen,Non-stick Pan,2,999,1998,UPI
+ORD0125,2026-03-26,Myra Khan,Delhi,Books,Learning Pandas,4,649,2596,UPI
+ORD0126,2026-01-13,Aisha Jain,Delhi,Home & Kitchen,Water Bottle,4,299,1196,Card
+ORD0127,2026-03-02,Atharv Nair,Ahmedabad,Books,Excel for Beginners,1,399,399,Card
+ORD0128,2026-02-18,Yash Khan,Lucknow,Electronics,Webcam,5,2299,11495,UPI
+ORD0129,2026-01-30,Isha Shah,Mumbai,Electronics,Keyboard,3,1499,4497,Cash
+ORD0130,2026-03-30,Kiara Sharma,Delhi,Electronics,External SSD,2,4999,9998,UPI
+ORD0131,2026-02-17,Aarohi Patel,Bengaluru,Electronics,Power Bank,3,1199,3597,Card
+ORD0132,2026-01-11,Misha Malhotra,Ahmedabad,Fashion,Sneakers,2,2199,4398,Card
+ORD0133,2026-01-30,Ira Rao,Kolkata,Books,Power BI Introduction,2,699,1398,UPI
+ORD0134,2026-03-28,Samar Mehta,Mumbai,Electronics,External SSD,3,4999,14997,UPI
+ORD0135,2026-03-23,Aarohi Rao,Kolkata,Home & Kitchen,Storage Box,3,399,1197,Cash
+ORD0136,2026-01-14,Sara Malhotra,Ahmedabad,Fashion,Handbag,4,1499,5996,UPI
+ORD0137,2026-03-26,Zoya Rao,Delhi,Home & Kitchen,Dinner Set,1,1799,1799,Card
+ORD0138,2026-02-06,Dhruv Sethi,Hyderabad,Electronics,Headphones,4,2999,11996,UPI
+ORD0139,2026-03-28,Advik Gupta,Delhi,Fashion,Winter Jacket,3,2499,7497,UPI
+ORD0140,2026-02-16,Advik Singh,Pune,Books,Python Basics,5,450,2250,UPI
+ORD0141,2026-01-17,Samar Das,Lucknow,Books,Excel for Beginners,2,399,798,Card
+ORD0142,2026-03-03,Rudra Nair,Mumbai,Home & Kitchen,Table Lamp,3,899,2697,Card
+ORD0143,2026-03-28,Zoya Reddy,Hyderabad,Electronics,USB-C Cable,2,349,698,UPI
+ORD0144,2026-03-10,Saanvi Jain,Hyderabad,Books,Python Basics,3,450,1350,Card
+ORD0145,2026-03-23,Meera Gupta,Bengaluru,Home & Kitchen,Storage Box,4,399,1596,Card
+ORD0146,2026-03-24,Vivaan Jain,Pune,Home & Kitchen,Storage Box,2,399,798,Card
+ORD0147,2026-01-05,Kiara Khan,Mumbai,Electronics,USB-C Cable,1,349,349,UPI
+ORD0148,2026-02-17,Samar Shah,Ahmedabad,Fashion,Handbag,4,1499,5996,Card
+ORD0149,2026-03-04,Misha Shah,Pune,Fashion,Handbag,1,1499,1499,UPI
+ORD0150,2026-02-26,Sara Das,Mumbai,Home & Kitchen,Non-stick Pan,4,999,3996,Net Banking
+ORD0151,2026-01-08,Zoya Rao,Bengaluru,Home & Kitchen,Wall Clock,3,699,2097,Net Banking
+ORD0152,2026-03-24,Ritvik Sharma,Delhi,Books,Data Analytics,2,599,1198,Cash
+ORD0153,2026-01-27,Vivaan Reddy,Bengaluru,Fashion,Sneakers,5,2199,10995,Card
+ORD0154,2026-03-18,Aarav Rao,Jaipur,Fashion,Kurti,2,749,1498,Net Banking
+ORD0155,2026-03-26,Diya Patel,Delhi,Home & Kitchen,Table Lamp,1,899,899,UPI
+ORD0156,2026-01-03,Aadhya Rao,Delhi,Fashion,Winter Jacket,3,2499,7497,UPI
+ORD0157,2026-01-09,Manav Jain,Hyderabad,Books,Data Science Handbook,1,799,799,Card
+ORD0158,2026-01-29,Misha Verma,Lucknow,Electronics,External SSD,5,4999,24995,UPI
+ORD0159,2026-02-21,Aarohi Gupta,Kolkata,Electronics,Wireless Mouse,4,599,2396,Card
+ORD0160,2026-02-11,Ritvik Patel,Mumbai,Books,Data Analytics,1,599,599,UPI
+ORD0161,2026-03-09,Rudra Jain,Lucknow,Home & Kitchen,Coffee Maker,5,2999,14995,Card
+ORD0162,2026-01-28,Aarohi Jain,Bengaluru,Electronics,Bluetooth Speaker,5,1799,8995,UPI
+ORD0163,2026-01-13,Yash Shah,Hyderabad,Books,Learning Pandas,4,649,2596,Card
+ORD0164,2026-01-09,Isha Singh,Mumbai,Home & Kitchen,Table Lamp,4,899,3596,UPI
+ORD0165,2026-01-08,Anvi Reddy,Lucknow,Home & Kitchen,Table Lamp,5,899,4495,UPI
+ORD0166,2026-03-27,Aarohi Verma,Pune,Electronics,Smart Watch,3,3499,10497,Card
+ORD0167,2026-03-06,Pari Patel,Kolkata,Home & Kitchen,Water Bottle,5,299,1495,UPI
+ORD0168,2026-02-17,Saanvi Rao,Ahmedabad,Electronics,Webcam,5,2299,11495,UPI
+ORD0169,2026-03-20,Pihu Sharma,Ahmedabad,Books,Data Science Handbook,5,799,3995,Net Banking
+ORD0170,2026-02-04,Kiara Nair,Hyderabad,Home & Kitchen,Mixer Grinder,2,2499,4998,UPI
+ORD0171,2026-01-09,Myra Sharma,Mumbai,Fashion,Winter Jacket,4,2499,9996,Card
+ORD0172,2026-02-28,Tara Mehta,Hyderabad,Fashion,Handbag,4,1499,5996,UPI
+ORD0173,2026-01-11,Anaya Patel,Jaipur,Home & Kitchen,Storage Box,5,399,1995,Cash
+ORD0174,2026-02-26,Aarohi Khan,Ahmedabad,Electronics,Bluetooth Speaker,3,1799,5397,UPI
+ORD0175,2026-01-15,Rohan Shah,Mumbai,Home & Kitchen,Non-stick Pan,5,999,4995,UPI
+ORD0176,2026-01-06,Dhruv Malhotra,Ahmedabad,Books,Data Science Handbook,3,799,2397,UPI
+ORD0177,2026-01-18,Atharv Kapoor,Hyderabad,Fashion,Formal Shirt,2,899,1798,UPI
+ORD0178,2026-01-17,Ayaan Reddy,Bengaluru,Books,Learning Pandas,2,649,1298,Card
+ORD0179,2026-01-06,Aarohi Sharma,Kolkata,Home & Kitchen,Water Bottle,4,299,1196,Net Banking
+ORD0180,2026-03-15,Zoya Shah,Pune,Home & Kitchen,Storage Box,4,399,1596,UPI
+ORD0181,2026-03-21,Ira Das,Mumbai,Electronics,Webcam,2,2299,4598,UPI
+ORD0182,2026-03-17,Zoya Roy,Mumbai,Electronics,Keyboard,4,1499,5996,UPI
+ORD0183,2026-02-12,Arjun Singh,Lucknow,Home & Kitchen,Electric Kettle,2,1199,2398,Card
+ORD0184,2026-03-24,Myra Joshi,Mumbai,Fashion,Kurti,3,749,2247,UPI
+ORD0185,2026-01-20,Vivaan Mehta,Kolkata,Fashion,Sneakers,5,2199,10995,Card
+ORD0186,2026-02-11,Yash Patel,Kolkata,Books,Power BI Introduction,5,699,3495,UPI
+ORD0187,2026-03-17,Anaya Das,Lucknow,Books,Statistics Made Easy,3,550,1650,UPI
+ORD0188,2026-01-08,Meera Kapoor,Mumbai,Books,Business Statistics,1,599,599,Card
+ORD0189,2026-03-06,Ayaan Jain,Ahmedabad,Electronics,Headphones,5,2999,14995,Card
+ORD0190,2026-03-25,Krish Nair,Ahmedabad,Electronics,External SSD,5,4999,24995,Card
+ORD0191,2026-01-14,Tara Singh,Lucknow,Fashion,Cotton T-Shirt,4,499,1996,Card
+ORD0192,2026-02-26,Aisha Roy,Ahmedabad,Electronics,Keyboard,4,1499,5996,UPI
+ORD0193,2026-02-22,Tara Sethi,Delhi,Home & Kitchen,Dinner Set,4,1799,7196,Cash
+ORD0194,2026-01-13,Pihu Malhotra,Pune,Home & Kitchen,Water Bottle,3,299,897,UPI
+ORD0195,2026-03-16,Myra Das,Pune,Fashion,Kurti,1,749,749,Net Banking
+ORD0196,2026-01-11,Kiara Reddy,Chennai,Books,Excel for Beginners,5,399,1995,Card
+ORD0197,2026-01-12,Aarohi Roy,Hyderabad,Home & Kitchen,Table Lamp,5,899,4495,UPI
+ORD0198,2026-02-13,Riya Kumar,Bengaluru,Home & Kitchen,Table Lamp,2,899,1798,Net Banking
+ORD0199,2026-01-13,Om Reddy,Lucknow,Fashion,Jeans,3,1299,3897,UPI
+ORD0200,2026-03-18,Ayaan Patel,Jaipur,Home & Kitchen,Storage Box,2,399,798,UPI
